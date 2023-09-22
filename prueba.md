@@ -1,3 +1,0 @@
-prueba
-
-- [Reuniones](reuniones)
