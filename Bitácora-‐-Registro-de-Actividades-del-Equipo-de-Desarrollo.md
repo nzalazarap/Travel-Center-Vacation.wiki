@@ -10,7 +10,6 @@ En este espacio, se registra cada paso dado en nuestro proyecto hacia la consecu
 Nuestra bitácora se actualiza constantemente para ofrecer información actualizada sobre el progreso del proyecto. Estamos comprometidos con la transparencia y la colaboración, y este espacio es una herramienta valiosa para lograrlo. 
 
 
-# Bitácora
 
 - [Contribuciones Daily 1](#contribuciones-daily-1)
 - [Contribuciones Daily 2](#contribuciones-daily-2)
