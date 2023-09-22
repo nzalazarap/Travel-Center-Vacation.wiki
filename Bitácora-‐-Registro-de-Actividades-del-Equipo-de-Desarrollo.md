@@ -11,41 +11,9 @@ Nuestra bitácora se actualiza constantemente para ofrecer información actualiz
 
 
 
-- [Contribuciones Daily 1](#contribuciones-daily-1)
-- [Contribuciones Daily 2](#contribuciones-daily-2)
-- [Contribuciones Daily 3](#contribuciones-daily-3)
-- [Contribuciones Daily 4](#contribuciones-daily-4)
-- [Contribuciones Daily 5](#contribuciones-daily-5)
-- [Contribuciones Daily 6](#contribuciones-daily-6)
-
-
-## Contribuciones Daily 1
-## Contribuciones Daily 2
-## Contribuciones Daily 3
-## Contribuciones Daily 4
-## Contribuciones Daily 5
-## Contribuciones Daily 6
-
-# Bitácora - Registro de Actividades del Equipo de Desarrollo
-
-- [Contribuciones Daily 1](#contribuciones-daily-1)
-  - [Donamaría, Julián](#donamaria-julian)
-  - [Morales, Aníbal E.](#morales-anibal-e)
-  - [Morales, Christopher](#morales-christopher)
-  - [Peralta, Katerinne F.](#peralta-katerinne-f)
-  - [Ponce de Leon, Diego A.](#ponce-de-leon-diego-a)
-  - [Pozzo, Carlos D.](#pozzo-carlos-d)
-  - [Rodríguez, Laura C.](#rodriguez-laura-c)
-  - [Velázquez, Noemí A.](#velazquez-noemi-a)
-  - [Zalazar, María N.](#zalazar-maria-n)
-
-- [Contribuciones Daily 2](#contribuciones-daily-2)
-  - [Donamaría, Julián](#donamaria-julian)
-  - [Morales, Aníbal E.](#morales-anibal-e)
-  - [Morales, Christopher](#morales-christopher)
-  - [Peralta, Katerinne F.](#peralta-katerinne-f)
-  - [Ponce de Leon, Diego A.](#ponce-de-leon-diego-a)
-  - [Pozzo, Carlos D.](#pozzo-carlos-d)
-  - [Rodríguez, Laura C.](#rodriguez-laura-c)
-  - [Velázquez, Noemí A.](#velazquez-noemi-a)
-  - [Zalazar, María N.](#zalazar-maria-n)
+- [Contribuciones Daily 1](contribuciones-daily-1)
+- [Contribuciones Daily 2](contribuciones-daily-2)
+- [Contribuciones Daily 3](contribuciones-daily-3)
+- [Contribuciones Daily 4](contribuciones-daily-4)
+- [Contribuciones Daily 5](contribuciones-daily-5)
+- [Contribuciones Daily 6](contribuciones-daily-6)
