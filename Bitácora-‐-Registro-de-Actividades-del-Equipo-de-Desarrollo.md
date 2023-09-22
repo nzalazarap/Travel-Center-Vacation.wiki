@@ -19,5 +19,39 @@ Nuestra bitácora se actualiza constantemente para ofrecer información actualiz
 - [Contribuciones Daily 5](#contribuciones-daily-5)
 - [Contribuciones Daily 6](#contribuciones-daily-6)
 
+# Bitácora - Registro de Actividades del Equipo de Desarrollo
+
+- [Contribuciones Daily 1](#contribuciones-daily-1)
+- [Contribuciones Daily 2](#contribuciones-daily-2)
+- [Contribuciones Daily 3](#contribuciones-daily-3)
+- [Contribuciones Daily 4](#contribuciones-daily-4)
+- [Contribuciones Daily 5](#contribuciones-daily-5)
+- [Contribuciones Daily 6](#contribuciones-daily-6)
+
 ## Contribuciones Daily 1
+# Bitácora - Registro de Actividades del Equipo de Desarrollo
+
+- [Contribuciones Daily 1](#contribuciones-daily-1)
+- [Contribuciones Daily 2](#contribuciones-daily-2)
+- [Contribuciones Daily 3](#contribuciones-daily-3)
+- [Contribuciones Daily 4](#contribuciones-daily-4)
+- [Contribuciones Daily 5](#contribuciones-daily-5)
+- [Contribuciones Daily 6](#contribuciones-daily-6)
+
+## Contribuciones Daily 1
+# Bitácora - Registro de Actividades del Equipo de Desarrollo
+
+- [Contribuciones Daily 1](#contribuciones-daily-1)
+- [Contribuciones Daily 2](#contribuciones-daily-2)
+- [Contribuciones Daily 3](#contribuciones-daily-3)
+- [Contribuciones Daily 4](#contribuciones-daily-4)
+- [Contribuciones Daily 5](#contribuciones-daily-5)
+- [Contribuciones Daily 6](#contribuciones-daily-6)
+
+## Contribuciones Daily 1
+## Contribuciones Daily 2
+## Contribuciones Daily 3
+## Contribuciones Daily 4
+## Contribuciones Daily 5
+## Contribuciones Daily 6
 
